@@ -933,6 +933,11 @@
       "pages/brews/profiles.tsx"
     ]
   },
+  "A RAPT device? Send its thingName too": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
+    ]
+  },
   "A removed pill": {
     "files": [
       "pages/screens/ScreenCard.tsx",
@@ -2550,6 +2555,7 @@
   "Copied": {
     "files": [
       "pages/devices/IspindelTab.tsx",
+      "pages/settings/RecorderPanel.tsx",
       "pages/settings/TokensSection.tsx"
     ]
   },
@@ -2557,6 +2563,7 @@
     "files": [
       "components/ImageLink.tsx",
       "pages/devices/IspindelTab.tsx",
+      "pages/settings/RecorderPanel.tsx",
       "pages/settings/SystemSection.tsx"
     ]
   },
@@ -2613,6 +2620,11 @@
   "Copy token": {
     "files": [
       "pages/settings/TokensSection.tsx"
+    ]
+  },
+  "Copy what looks like {example} into your GitHub issue.": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
     ]
   },
   "Copy your API key from Bricks and replace <BRICKS_API_KEY> in the body.": {
@@ -2694,6 +2706,7 @@
     "files": [
       "components/ImageLink.tsx",
       "pages/devices/IspindelTab.tsx",
+      "pages/settings/RecorderPanel.tsx",
       "pages/settings/SystemSection.tsx",
       "pages/settings/TokensSection.tsx"
     ]
@@ -3666,6 +3679,11 @@
       "pages/alerts/AlertsPage.tsx",
       "pages/brews/BrewAlerts.tsx",
       "pages/webhooks/WebhookEditor.tsx"
+    ]
+  },
+  "Encrypted": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
     ]
   },
   "End \"{name}\"?": {
@@ -6585,6 +6603,11 @@
       "pages/settings/UpdateSection.tsx"
     ]
   },
+  "Newer RAPT devices encrypt what they send, and their thingName is the key. To find it:": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
+    ]
+  },
   "Next": {
     "files": [
       "pages/Dashboard.tsx",
@@ -6943,6 +6966,11 @@
       "pages/screens/FoundScreens.tsx"
     ]
   },
+  "Nothing found? Open the Network tab, reload the page and search it for thingName (Ctrl+F).": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
+    ]
+  },
   "Nothing heard for {minutes} min": {
     "files": [
       "pages/alerts/describe.ts"
@@ -7156,6 +7184,11 @@
   "On {pill}. Readings are already being recorded, so you can start a brew any time, even after pitching.": {
     "files": [
       "pages/pill/StartBrewModal.tsx"
+    ]
+  },
+  "On a computer, sign in to {site} and open the device's own page.": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
     ]
   },
   "On average the points are {rms} points from the curve: re-measure any that are far out, or delete them.": {
@@ -7955,6 +7988,11 @@
   "Presets": {
     "files": [
       "components/PictureDesigner.tsx"
+    ]
+  },
+  "Press F12, go to the Console tab, paste this in and press Enter:": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
     ]
   },
   "Preview": {

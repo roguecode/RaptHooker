@@ -116,3 +116,47 @@
   font-size: 0.78rem;
   word-break: break-all;
 }
+
+.bt-thing {
+  margin-top: 0.9rem;
+  font-size: 0.9rem;
+}
+
+.bt-thing summary {
+  cursor: pointer;
+  font-weight: 650;
+  color: var(--muted);
+}
+
+.bt-thing[open] summary {
+  margin-bottom: 0.5rem;
+}
+
+.bt-thing p,
+.bt-thing ol {
+  margin: 0 0 0.5rem;
+}
+
+.bt-thing ol {
+  padding-left: 1.3rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.bt-thing a {
+  text-decoration: underline;
+}
+
+.bt-snippet {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.3rem;
+}
+
+.bt-snippet code {
+  flex: 0 1 auto;
+  font-size: 0.8rem;
+  overflow-wrap: anywhere;
+}

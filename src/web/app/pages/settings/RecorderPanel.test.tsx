@@ -91,6 +91,9 @@ describe('RecorderPanel', () => {
     // A RAPT device the hub can't read yet is the likely one; one it reads already isn't.
     expect([gadget, unknownRapt, pill].map((c) => (c as HTMLInputElement).checked)).toEqual([false, true, false]);
     expect(screen.getByText('Already supported: RAPT Pill')).toBeTruthy();
+    // "PT" then 0xB2: encrypted, so it needs its thingName.
+    expect(screen.getAllByText('Encrypted')).toHaveLength(1);
+    expect(within(unknownRapt.closest('label')!).getByText('Encrypted')).toBeTruthy();
     expect(screen.getByText('0xffff: 0107d001')).toBeTruthy();
     expect(screen.getByText('RAPT 0x4152: 5054b2010203')).toBeTruthy();
     expect(screen.getByText(/3 devices heard/)).toBeTruthy();
@@ -140,5 +143,19 @@ describe('RecorderPanel', () => {
     await waitFor(() =>
       expect((screen.getByRole('button', { name: /Tick a device to download/ }) as HTMLButtonElement).disabled).toBe(true),
     );
+  });
+
+  it("says how to find a RAPT device's thingName, and copies the line to run", async () => {
+    const writeText = vi.fn(async () => undefined);
+    Object.defineProperty(window, 'isSecureContext', { value: true, configurable: true });
+    Object.defineProperty(navigator, 'clipboard', { value: { writeText }, configurable: true });
+    render(createElement(RecorderPanel));
+    const help = (await screen.findByText('A RAPT device? Send its thingName too')).closest('details')!;
+    expect(within(help).getByRole('link', { name: 'brew.rapt.io' }).getAttribute('href')).toBe('https://brew.rapt.io');
+    const line = 'document.documentElement.outerHTML.match(/"thingName":"([^"]+)"/g)';
+    expect(within(help).getByText(line)).toBeTruthy();
+    fireEvent.click(within(help).getByRole('button', { name: /Copy/ }));
+    await waitFor(() => expect(writeText).toHaveBeenCalledWith(line));
+    expect(live.toast).toHaveBeenCalledWith({ tone: 'success', title: 'Copied' });
   });
 });

@@ -2470,5 +2470,12 @@
   "The recording is full, so it isn't keeping everything it hears.": "De opname is vol, dus houdt niet alles bij wat hij hoort.",
   "Tick a device to download": "Vink een apparaat aan om te downloaden",
   "What did you just do? (say, \"set to 18 °C\")": "Wat deed je net? (bijvoorbeeld „op 18 °C gezet”)",
-  "While it records, for up to an hour, the hub listens to everything nearby. That keeps the Bluetooth radio busier, which can slow a Pi 3's Wi-Fi.": "Tijdens de opname, hooguit een uur, luistert de hub naar alles in de buurt. Daardoor heeft de Bluetooth-radio het drukker, wat de wifi van een Pi 3 kan vertragen."
+  "While it records, for up to an hour, the hub listens to everything nearby. That keeps the Bluetooth radio busier, which can slow a Pi 3's Wi-Fi.": "Tijdens de opname, hooguit een uur, luistert de hub naar alles in de buurt. Daardoor heeft de Bluetooth-radio het drukker, wat de wifi van een Pi 3 kan vertragen.",
+  "A RAPT device? Send its thingName too": "Een RAPT-apparaat? Stuur ook de thingName mee",
+  "Copy what looks like {example} into your GitHub issue.": "Kopieer wat eruitziet als {example} naar je GitHub-issue.",
+  "Encrypted": "Versleuteld",
+  "Newer RAPT devices encrypt what they send, and their thingName is the key. To find it:": "Nieuwere RAPT-apparaten versleutelen wat ze sturen, en hun thingName is de sleutel. Zo vind je die:",
+  "Nothing found? Open the Network tab, reload the page and search it for thingName (Ctrl+F).": "Niets gevonden? Open het tabblad Netwerk, laad de pagina opnieuw en zoek daar naar thingName (Ctrl+F).",
+  "On a computer, sign in to {site} and open the device's own page.": "Log op een computer in bij {site} en open de pagina van het apparaat.",
+  "Press F12, go to the Console tab, paste this in and press Enter:": "Druk op F12, ga naar het tabblad Console, plak dit erin en druk op Enter:"
 }

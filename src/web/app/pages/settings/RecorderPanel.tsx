@@ -4,11 +4,16 @@ import { errorText, http } from '../../api';
 import { useLive } from '../../live';
 import { timeOnly, useNow } from '../../format';
 import { t, tp } from '../../i18n';
+import { Trans } from '../../i18n/Trans';
 import { Icon } from '../../components/Icon';
 import { SignalBars } from '../../components/ui';
+import { copyText } from './copy';
 
 const URL = '/api/bluetooth/recording';
 const NEW_DEVICE_ISSUE = 'https://github.com/roguecode/RaptHooker/issues/new?template=new-device.yml';
+const RAPT_PORTAL = 'https://brew.rapt.io';
+/** Finds a RAPT device's thingName on its page at brew.rapt.io, run in the browser's console. */
+const THING_NAME_SNIPPET = 'document.documentElement.outerHTML.match(/"thingName":"([^"]+)"/g)';
 const POLL_MS = 2000;
 /** Company ids worth naming. A device the hub can't read yet that sends RAPT's or KegLand's is ticked to start with. */
 const COMPANIES: Record<string, string> = { '0x4152': 'RAPT', '0x454b': 'KegLand', '0x004c': 'Apple' };
@@ -28,6 +33,53 @@ const clock = (ms: number) => {
 };
 
 const suggested = (d: RecordedDevice) => !d.known && Object.keys(d.manufacturer).some((id) => KEGLAND.has(id));
+/**
+ * RAPT data whose version byte (after "PT") is 0xB_: encrypted with the device's thingName. Pills on newer firmware send
+ * one too, beside their usual reading, so only for devices the hub can't read yet.
+ */
+const encrypted = (d: RecordedDevice) => !d.known && /^5054b/i.test(d.manufacturer['0x4152'] ?? '');
+
+/** How to find a RAPT device's thingName, which newer ones encrypt their adverts with. */
+function ThingNameHelp() {
+  const { toast } = useLive();
+  const copy = async () => {
+    const ok = await copyText(THING_NAME_SNIPPET);
+    toast(ok ? { tone: 'success', title: t('Copied') } : { tone: 'error', title: t("Couldn't copy"), body: THING_NAME_SNIPPET });
+  };
+  return (
+    <details className="bt-thing">
+      <summary>{t('A RAPT device? Send its thingName too')}</summary>
+      <p>{t('Newer RAPT devices encrypt what they send, and their thingName is the key. To find it:')}</p>
+      <ol>
+        <li>
+          <Trans
+            text={t("On a computer, sign in to {site} and open the device's own page.")}
+            values={{
+              site: (
+                <a href={RAPT_PORTAL} target="_blank" rel="noreferrer">
+                  brew.rapt.io
+                </a>
+              ),
+            }}
+          />
+        </li>
+        <li>
+          {t('Press F12, go to the Console tab, paste this in and press Enter:')}
+          <div className="bt-snippet">
+            <code>{THING_NAME_SNIPPET}</code>
+            <button type="button" className="btn small" onClick={() => void copy()}>
+              <Icon name="copy" size={14} /> {t('Copy')}
+            </button>
+          </div>
+        </li>
+        <li>
+          <Trans text={t('Copy what looks like {example} into your GitHub issue.')} values={{ example: <code>FermChamber-1b2c…</code> }} />
+        </li>
+      </ol>
+      <p className="hint">{t('Nothing found? Open the Network tab, reload the page and search it for thingName (Ctrl+F).')}</p>
+    </details>
+  );
+}
 
 function DeviceRow({ d, ticked, onTick }: { d: RecordedDevice; ticked: boolean; onTick: (on: boolean) => void }) {
   const data = [
@@ -41,6 +93,7 @@ function DeviceRow({ d, ticked, onTick }: { d: RecordedDevice; ticked: boolean; 
         <h4>
           {d.name ?? d.deviceType ?? d.address}
           {d.known && <span className="chip success">{t('Already supported: {device}', { device: DEVICES[d.known] })}</span>}
+          {encrypted(d) && <span className="chip warning">{t('Encrypted')}</span>}
         </h4>
         <p>
           {d.name || d.deviceType ? `${d.address} · ` : ''}
@@ -257,6 +310,7 @@ export function RecorderPanel() {
           )}
         </div>
       )}
+      <ThingNameHelp />
     </>
   );
 }

@@ -21,6 +21,12 @@ body:
       description: Drag the file you downloaded (rapthooker-bluetooth-….json) in here.
     validations:
       required: true
+  - type: input
+    id: thingname
+    attributes:
+      label: thingName (RAPT devices)
+      description: Newer RAPT devices encrypt what they send. How to find it is under Record a new device, in A RAPT device? Send its thingName too.
+      placeholder: FermChamber-1b2c…
   - type: textarea
     id: readings
     attributes:

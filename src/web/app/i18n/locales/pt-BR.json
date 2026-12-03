@@ -2522,5 +2522,12 @@
   "The recording is full, so it isn't keeping everything it hears.": "A gravação está cheia, então não guarda tudo o que ouve.",
   "Tick a device to download": "Marque um dispositivo para baixar",
   "What did you just do? (say, \"set to 18 °C\")": "O que você acabou de fazer? (por exemplo, \"ajustado para 18 °C\")",
-  "While it records, for up to an hour, the hub listens to everything nearby. That keeps the Bluetooth radio busier, which can slow a Pi 3's Wi-Fi.": "Enquanto grava, por até uma hora, o hub escuta tudo por perto. Isso deixa o rádio Bluetooth mais ocupado, o que pode deixar o Wi-Fi de um Pi 3 mais lento."
+  "While it records, for up to an hour, the hub listens to everything nearby. That keeps the Bluetooth radio busier, which can slow a Pi 3's Wi-Fi.": "Enquanto grava, por até uma hora, o hub escuta tudo por perto. Isso deixa o rádio Bluetooth mais ocupado, o que pode deixar o Wi-Fi de um Pi 3 mais lento.",
+  "A RAPT device? Send its thingName too": "Um dispositivo RAPT? Envie também o thingName dele",
+  "Copy what looks like {example} into your GitHub issue.": "Copie o que parece com {example} para a sua issue no GitHub.",
+  "Encrypted": "Criptografado",
+  "Newer RAPT devices encrypt what they send, and their thingName is the key. To find it:": "Os dispositivos RAPT mais novos criptografam o que enviam, e o thingName deles é a chave. Para encontrá-lo:",
+  "Nothing found? Open the Network tab, reload the page and search it for thingName (Ctrl+F).": "Não achou nada? Abra a aba Rede, recarregue a página e procure thingName nela (Ctrl+F).",
+  "On a computer, sign in to {site} and open the device's own page.": "Num computador, entre em {site} e abra a página do dispositivo.",
+  "Press F12, go to the Console tab, paste this in and press Enter:": "Aperte F12, vá até a aba Console, cole isto e aperte Enter:"
 }

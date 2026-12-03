@@ -27,3 +27,92 @@
 .bt-caught p.bt-low {
   color: var(--warning);
 }
+
+.bt-recorder {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.bt-recorder .hint,
+.bt-recorder .bt-warn {
+  margin: 0;
+}
+
+.bt-steps {
+  margin: 0;
+  padding-left: 1.3rem;
+  font-size: 0.92rem;
+}
+
+.bt-rec-head,
+.bt-rec-actions,
+.bt-note {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.bt-rec-head .bt-rec-ends {
+  flex: 1;
+}
+
+.bt-rec-dot {
+  display: inline-block;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: currentColor;
+  animation: bt-rec-blink 1.2s ease-in-out infinite;
+}
+
+@keyframes bt-rec-blink {
+  50% {
+    opacity: 0.25;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bt-rec-dot {
+    animation: none;
+  }
+}
+
+.bt-warn {
+  color: var(--warning);
+  font-size: 0.9rem;
+}
+
+.bt-note .input {
+  flex: 1 1 14rem;
+}
+
+.bt-notes {
+  margin: 0;
+  padding-left: 1.1rem;
+  font-size: 0.9rem;
+}
+
+.bt-devices {
+  max-height: 28rem;
+  overflow-y: auto;
+}
+
+.bt-device {
+  cursor: pointer;
+}
+
+.bt-device h4 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.bt-data {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.78rem;
+  word-break: break-all;
+}

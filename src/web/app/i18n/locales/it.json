@@ -2437,5 +2437,38 @@
   "Look there": "Cerca lì",
   "Nothing answered at {address}.": "Nessuna risposta da {address}.",
   "That's not a RaptHooker screen.": "Non è uno schermo RaptHooker.",
-  "{name} is already on this hub.": "{name} è già di questo hub."
+  "{name} is already on this hub.": "{name} è già di questo hub.",
+  "{count} change|{count} changes": {
+    "one": "{count} modifica",
+    "other": "{count} modifiche"
+  },
+  "{count} device heard. Yours is likely to have the strongest signal, at the top.|{count} devices heard. Yours is likely to have the strongest signal, at the top.": {
+    "one": "{count} dispositivo ricevuto. Il tuo probabilmente ha il segnale più forte, in cima.",
+    "other": "{count} dispositivi ricevuti. Il tuo probabilmente ha il segnale più forte, in cima."
+  },
+  "Add note": "Aggiungi nota",
+  "Already supported: {device}": "Già supportato: {device}",
+  "Discard": "Scarta",
+  "Download {count} device|Download {count} devices": {
+    "one": "Scarica {count} dispositivo",
+    "other": "Scarica {count} dispositivi"
+  },
+  "Got a Bluetooth brewing device RaptHooker can't read yet? Record what the hub hears from it and share the file in a GitHub issue, so support can be added.": "Hai un dispositivo Bluetooth per la birra che RaptHooker non sa ancora leggere? Registra ciò che l'hub riceve e condividi il file in una segnalazione su GitHub, così si potrà aggiungere il supporto.",
+  "Nothing heard yet.": "Ancora niente ricevuto.",
+  "Only what relays pass on is being recorded: {reason}": "Si registra solo ciò che passano i relè: {reason}",
+  "Open a GitHub issue": "Apri una segnalazione su GitHub",
+  "Record a new device": "Registra un nuovo dispositivo",
+  "Recorded {time}": "Registrati {time}",
+  "Recording": "In registrazione",
+  "Start recording": "Avvia la registrazione",
+  "Start recording, then change what it measures or its settings a few times, adding a note each time (say, \"in iced water\" or \"set to 18 °C\").": "Avvia la registrazione, poi cambia qualche volta ciò che misura o le sue impostazioni, aggiungendo ogni volta una nota (ad esempio «in acqua ghiacciata» o «impostato a 18 °C»).",
+  "Stop": "Ferma",
+  "Stop, tick your device and download the file.": "Ferma, spunta il tuo dispositivo e scarica il file.",
+  "Stops by itself at {time}": "Si ferma da sola alle {time}",
+  "Switch the device on and put it next to the hub.": "Accendi il dispositivo e mettilo vicino all'hub.",
+  "The file has what the devices you tick sent, with their Bluetooth addresses, and your notes. Nothing about any other device.": "Il file contiene ciò che hanno inviato i dispositivi spuntati, con i loro indirizzi Bluetooth, e le tue note. Niente sugli altri dispositivi.",
+  "The recording is full, so it isn't keeping everything it hears.": "La registrazione è piena, quindi non tiene tutto ciò che riceve.",
+  "Tick a device to download": "Spunta un dispositivo da scaricare",
+  "What did you just do? (say, \"set to 18 °C\")": "Cosa hai appena fatto? (ad esempio «impostato a 18 °C»)",
+  "While it records, for up to an hour, the hub listens to everything nearby. That keeps the Bluetooth radio busier, which can slow a Pi 3's Wi-Fi.": "Durante la registrazione, fino a un'ora, l'hub ascolta tutto ciò che c'è nelle vicinanze. La radio Bluetooth resta più occupata e il Wi-Fi di un Pi 3 può rallentare."
 }

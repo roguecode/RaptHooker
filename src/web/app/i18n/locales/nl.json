@@ -2437,5 +2437,38 @@
   "Look there": "Daar zoeken",
   "Nothing answered at {address}.": "Niets reageerde op {address}.",
   "That's not a RaptHooker screen.": "Dat is geen RaptHooker-scherm.",
-  "{name} is already on this hub.": "{name} hoort al bij deze hub."
+  "{name} is already on this hub.": "{name} hoort al bij deze hub.",
+  "{count} change|{count} changes": {
+    "one": "{count} wijziging",
+    "other": "{count} wijzigingen"
+  },
+  "{count} device heard. Yours is likely to have the strongest signal, at the top.|{count} devices heard. Yours is likely to have the strongest signal, at the top.": {
+    "one": "{count} apparaat gehoord. Dat van jou heeft waarschijnlijk het sterkste signaal, bovenaan.",
+    "other": "{count} apparaten gehoord. Dat van jou heeft waarschijnlijk het sterkste signaal, bovenaan."
+  },
+  "Add note": "Notitie toevoegen",
+  "Already supported: {device}": "Al ondersteund: {device}",
+  "Discard": "Weggooien",
+  "Download {count} device|Download {count} devices": {
+    "one": "{count} apparaat downloaden",
+    "other": "{count} apparaten downloaden"
+  },
+  "Got a Bluetooth brewing device RaptHooker can't read yet? Record what the hub hears from it and share the file in a GitHub issue, so support can be added.": "Heb je een Bluetooth-brouwapparaat dat RaptHooker nog niet kan lezen? Neem op wat de hub ervan hoort en deel het bestand in een GitHub-issue, zodat er ondersteuning voor kan komen.",
+  "Nothing heard yet.": "Nog niets gehoord.",
+  "Only what relays pass on is being recorded: {reason}": "Alleen wat relays doorgeven wordt opgenomen: {reason}",
+  "Open a GitHub issue": "Een GitHub-issue openen",
+  "Record a new device": "Een nieuw apparaat opnemen",
+  "Recorded {time}": "{time} opgenomen",
+  "Recording": "Opname loopt",
+  "Start recording": "Opname starten",
+  "Start recording, then change what it measures or its settings a few times, adding a note each time (say, \"in iced water\" or \"set to 18 °C\").": "Start de opname en verander dan een paar keer wat het meet of de instellingen, met elke keer een notitie (bijvoorbeeld „in ijswater” of „op 18 °C gezet”).",
+  "Stop": "Stoppen",
+  "Stop, tick your device and download the file.": "Stop, vink je apparaat aan en download het bestand.",
+  "Stops by itself at {time}": "Stopt vanzelf om {time}",
+  "Switch the device on and put it next to the hub.": "Zet het apparaat aan en leg het naast de hub.",
+  "The file has what the devices you tick sent, with their Bluetooth addresses, and your notes. Nothing about any other device.": "Het bestand bevat wat de aangevinkte apparaten stuurden, met hun Bluetooth-adressen, en je notities. Niets over andere apparaten.",
+  "The recording is full, so it isn't keeping everything it hears.": "De opname is vol, dus houdt niet alles bij wat hij hoort.",
+  "Tick a device to download": "Vink een apparaat aan om te downloaden",
+  "What did you just do? (say, \"set to 18 °C\")": "Wat deed je net? (bijvoorbeeld „op 18 °C gezet”)",
+  "While it records, for up to an hour, the hub listens to everything nearby. That keeps the Bluetooth radio busier, which can slow a Pi 3's Wi-Fi.": "Tijdens de opname, hooguit een uur, luistert de hub naar alles in de buurt. Daardoor heeft de Bluetooth-radio het drukker, wat de wifi van een Pi 3 kan vertragen."
 }

@@ -124,6 +124,12 @@
     ],
     "plural": true
   },
+  "{count} change|{count} changes": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
+    ],
+    "plural": true
+  },
   "{count} day {h} h|{count} days {h} h": {
     "files": [
       "format.ts"
@@ -140,6 +146,12 @@
   "{count} day into the brew|{count} days into the brew": {
     "files": [
       "pages/alerts/describe.ts"
+    ],
+    "plural": true
+  },
+  "{count} device heard. Yours is likely to have the strongest signal, at the top.|{count} devices heard. Yours is likely to have the strongest signal, at the top.": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
     ],
     "plural": true
   },
@@ -1171,6 +1183,11 @@
       "pages/dashboard/NearbyCard.tsx"
     ]
   },
+  "Add note": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
+    ]
+  },
   "Add one to get notified.": {
     "files": [
       "pages/alerts/AlertsPage.tsx"
@@ -1480,6 +1497,11 @@
   "Already set up": {
     "files": [
       "pages/screens/AddScreen.tsx"
+    ]
+  },
+  "Already supported: {device}": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
     ]
   },
   "Also reset the screen, so it opens its own Wi-Fi for setting up again": {
@@ -3314,6 +3336,11 @@
       "pages/brews/BrewAlerts.tsx"
     ]
   },
+  "Discard": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
+    ]
+  },
   "Discovery prefix": {
     "files": [
       "pages/settings/MqttSection.tsx"
@@ -3430,6 +3457,12 @@
       "pages/settings/SystemSection.tsx",
       "pages/webhooks/WebhooksPage.tsx"
     ]
+  },
+  "Download {count} device|Download {count} devices": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
+    ],
+    "plural": true
   },
   "Download a copy now": {
     "files": [
@@ -4496,6 +4529,11 @@
   "Going off": {
     "files": [
       "pages/brews/BrewAlerts.tsx"
+    ]
+  },
+  "Got a Bluetooth brewing device RaptHooker can't read yet? Record what the hub hears from it and share the file in a GitHub issue, so support can be added.": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
     ]
   },
   "Got a screen RaptHooker supports ({names})? It can set it up to show this by itself.": {
@@ -6872,7 +6910,8 @@
       "pages/brews/SummaryPage.tsx",
       "pages/brews/brewText.ts",
       "pages/brews/events.tsx",
-      "pages/brews/profiles.tsx"
+      "pages/brews/profiles.tsx",
+      "pages/settings/RecorderPanel.tsx"
     ]
   },
   "Note it on the brew's timeline": {
@@ -6912,6 +6951,11 @@
   "Nothing heard from the pill for a while": {
     "files": [
       "pages/alerts/strings.ts"
+    ]
+  },
+  "Nothing heard yet.": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
     ]
   },
   "Nothing in it yet.": {
@@ -7296,6 +7340,11 @@
       "pages/webhooks/ScheduleFields.tsx"
     ]
   },
+  "Only what relays pass on is being recorded: {reason}": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
+    ]
+  },
   "Only while a brew is running": {
     "files": [
       "pages/alerts/RuleModal.tsx",
@@ -7315,6 +7364,11 @@
   "Open a chat with your new bot and send it any message (or add the bot to a group).": {
     "files": [
       "pages/alerts/strings.ts"
+    ]
+  },
+  "Open a GitHub issue": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
     ]
   },
   "Open it, choose View instructions and note the Server URL, e.g. /iot/abc123/ispindel.": {
@@ -8220,9 +8274,20 @@
       "pages/webhooks/DeliveryLog.tsx"
     ]
   },
+  "Record a new device": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
+    ]
+  },
   "Record again": {
     "files": [
-      "pages/settings/PillsSection.tsx"
+      "pages/settings/PillsSection.tsx",
+      "pages/settings/RecorderPanel.tsx"
+    ]
+  },
+  "Recorded {time}": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
     ]
   },
   "recorded by {name}": {
@@ -8238,6 +8303,11 @@
   "Recorded with RaptHooker.": {
     "files": [
       "pages/brews/SummaryPage.tsx"
+    ]
+  },
+  "Recording": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
     ]
   },
   "Recording again": {
@@ -9462,9 +9532,19 @@
       "pages/webhooks/strings.ts"
     ]
   },
+  "Start recording": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
+    ]
+  },
   "Start recording again": {
     "files": [
       "pages/pill/PillSettings.tsx"
+    ]
+  },
+  "Start recording, then change what it measures or its settings a few times, adding a note each time (say, \"in iced water\" or \"set to 18 °C\").": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
     ]
   },
   "Start with a preset": {
@@ -9557,6 +9637,11 @@
       "pages/pill/Tiles.tsx"
     ]
   },
+  "Stop": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
+    ]
+  },
   "Stop comparing": {
     "files": [
       "pages/brews/BrewsPage.tsx"
@@ -9567,9 +9652,19 @@
       "pages/settings/PillsSection.tsx"
     ]
   },
+  "Stop, tick your device and download the file.": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
+    ]
+  },
   "Stopped. Start it again, then reload this page.": {
     "files": [
       "pages/settings/SystemSection.tsx"
+    ]
+  },
+  "Stops by itself at {time}": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
     ]
   },
   "Storage": {
@@ -9627,6 +9722,11 @@
   "Switch on": {
     "files": [
       "pages/webhooks/WebhooksPage.tsx"
+    ]
+  },
+  "Switch the device on and put it next to the hub.": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
     ]
   },
   "Switch the thermometer on. It sends its temperature over Bluetooth all the time.": {
@@ -10051,6 +10151,11 @@
       "pages/webhooks/WebhooksPage.tsx"
     ]
   },
+  "The file has what the devices you tick sent, with their Bluetooth addresses, and your notes. Nothing about any other device.": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
+    ]
+  },
   "The firmware didn't install, so the screen still has its own. Unplug it, plug it back in and try again.": {
     "files": [
       "pages/screens/strings.ts"
@@ -10405,6 +10510,11 @@
   "The readings from {from} to {to} are back on the chart.": {
     "files": [
       "components/ExclusionControls.tsx"
+    ]
+  },
+  "The recording is full, so it isn't keeping everything it hears.": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
     ]
   },
   "The same clock on an ESP32-C2, whose update page asks for files named SDC2…: connect it to your Wi-Fi from its own page, then set it up from its address. Until its first update it keeps the firmware it came with, and can go back to it.": {
@@ -10826,6 +10936,11 @@
   "Through your mail provider's SMTP server": {
     "files": [
       "pages/alerts/strings.ts"
+    ]
+  },
+  "Tick a device to download": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
     ]
   },
   "Tilt": {
@@ -11604,6 +11719,11 @@
       "pages/pill/DataSources.tsx"
     ]
   },
+  "What did you just do? (say, \"set to 18 °C\")": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
+    ]
+  },
   "What doesn't fit at a readable size is left out, so check the preview.": {
     "files": [
       "components/PictureDesigner.tsx"
@@ -11765,6 +11885,11 @@
   "While brewing": {
     "files": [
       "pages/webhooks/WebhooksPage.tsx"
+    ]
+  },
+  "While it records, for up to an hour, the hub listens to everything nearby. That keeps the Bluetooth radio busier, which can slow a Pi 3's Wi-Fi.": {
+    "files": [
+      "pages/settings/RecorderPanel.tsx"
     ]
   },
   "Why: {reason}": {

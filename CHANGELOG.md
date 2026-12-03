@@ -8,7 +8,7 @@ and the version numbers follow [Semantic Versioning](https://semver.org/).
 ### Added
 
 - Record what a Bluetooth device RaptHooker doesn't support yet sends (Settings → Bluetooth → Record a new device), to
-  share in a GitHub issue so it can be added
+  share in a GitHub issue so it can be added. It also says how to find a RAPT device's thingName, which newer ones need
 - API: `/api/bluetooth/recording`
 
 ## [0.12.0] - 2026-11-23

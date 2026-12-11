@@ -5,6 +5,11 @@ and the version numbers follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Fixed
+
+- The Docker image couldn't be built from a fresh copy of the repo: its config file was missing
+  ([docs/docker.md](docs/docker.md))
+
 ## [0.12.0] - 2026-11-23
 
 ### Added

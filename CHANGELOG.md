@@ -5,17 +5,18 @@ and the version numbers follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.12.1] - 2026-12-11
+
 ### Added
 
-- API: `hidden` on alert events, and `PUT /api/alerts/events/:id`
+- API: alerts can be left off the charts (`hidden` on alert events, `PUT /api/alerts/events/:id`)
 
 ### Fixed
 
-- The Docker image couldn't be built from a fresh copy of the repo: its config file was missing
-  ([docs/docker.md](docs/docker.md))
-- An alert's note on the timeline now hides and shows the alert on the chart, and deleting the note takes the alert off
-  the chart ([#46](https://github.com/roguecode/RaptHooker/issues/46)). Older versions still show every alert.
-- Accents that showed as "?" in some translations
+- Hiding or deleting an alert's note on the timeline now takes the alert off the chart
+  ([#46](https://github.com/roguecode/RaptHooker/issues/46))
+- The Docker image now builds from a fresh copy of the repo
+- Accents no longer show as "?" in some translations
 
 ## [0.12.0] - 2026-11-23
 
